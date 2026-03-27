@@ -4,10 +4,10 @@
   "description": "",
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node --watch index.ts",
+    "start": "node --watch worker.ts & node --watch producent.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
